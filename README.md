@@ -1,4 +1,4 @@
-# ST211 – Software Testing and Quality Assurance
+# ST211 – Automated Software Testing (AST)
 
 Welcome to my **ST211 course repository**! This repository contains my lab exercises, quizzes, Python programming assignments, and practical work completed throughout the course.
 

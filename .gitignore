@@ -8,3 +8,9 @@ __pycache__/
 .coverage
 .coverage.*
 htmlcov/
+
+# Midterm temporary files
+st211-midterm--Astryx-/.venv/
+st211-midterm--Astryx-/.pytest_cache/
+st211-midterm--Astryx-/**/__pycache__/
+st211-midterm--Astryx-/.coverage

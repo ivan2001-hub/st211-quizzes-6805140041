@@ -96,5 +96,4 @@ Each lab and quiz provides practical experience in writing test cases, finding e
 
 Student ID: 6805140041
 
-Course: Software Testing and Quality Assurance
-
+Course: Automated Software Testing 
